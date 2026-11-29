@@ -1,0 +1,54 @@
+.gridItem1-jonasBild img{
+    width: 250px;
+    border-radius: 50%;
+}
+
+.gridItem1-jonasBild img:hover{
+     transform: scale(1.2);
+}
+
+.presentation{
+    display: grid;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* .presentation h1{
+    grid-row: 2;
+    grid-column: 2;
+} */
+
+/* .gridItem1-jonasBild{
+    grid-row: 1; 
+    grid-column: 1; 
+} */
+
+
+/*Anpassar layouten för skärmar som är minst 768px eller bredare.*/
+
+/* @media (min-width: 768px) {
+    .presentation h1 {
+        grid-row: 1;
+        grid-column: 2;
+    }
+
+    .gridItem1-jonasBild {
+        grid-row: 2;
+        grid-column: 1;
+    }
+
+    .gridItem2-omMig {
+        grid-row: 2;
+        grid-column: 2;
+    }
+} */
+
+.bildspel img{
+    max-width: 600px;
+    width: 90%;
+    /* border-radius: 10px; finns i gruppens css. */
+}
+
+.bildspel {
+    text-align: center;
+}
