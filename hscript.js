@@ -16,7 +16,7 @@ const  writeProjectsToDom = (project) => {
     const title = document.createElement("h3")
     title.textContent = project.title;
 
-    const customer = document.createElement("p")
+    const customer = document.createElement("h4")
     customer.textContent = project.customer;
 
     const description = document.createElement("p")

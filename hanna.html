@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +12,7 @@
     <script src="hscript.js" defer></script>
 </head>
 <body>
-    <header>
+    <header id="top">
         <img src="logo.svg" alt="Vektor Studio logotyp" id="logo">
         <input type="checkbox" id="menu-toggle">
         <label for="menu-toggle" id="menuIcon">&#9776;</label>
@@ -25,21 +25,17 @@
     
     <h1>Innehålls- & Mediaproducent</h1>
 
-    <div ><!--class=""-->
+    <div class="profile">
         <img src="" alt="Bild på Hanna Roos">
         <p>Hanna Roos</p>
     </div>
 
-
-    <h2>Om mig</h2>
-    <p>Hej! Jag arbetar som Innehålls- & Mediaproducent på Vektor Studio. Mitt fokus är att hjälpa företag att kommunicera tydligt och skapa ett starkt första intryck på webben.
-
-Jag brinner för att kombinera kreativitet med strategi för att skapa innehåll som engagerar besökare och stärker varumärken. Genom arbete med webbtexter, bildmaterial, kampanjer och digital kommunikation hjälper jag företag att nå ut till rätt målgrupp på ett effektivt sätt.
-
-I mina projekt arbetar jag ofta med copywriting, innehållsplanering och visuell kommunikation. Målet är alltid att skapa en enhetlig upplevelse där text, bilder och design samverkar för att förmedla kundens budskap på bästa möjliga sätt.
-
-Nedan kan du se ett urval av projekt där fokus har legat på innehållsproduktion, varumärkesutveckling och digital marknadsföring.</p>
-
+    <section id="about-me">
+        <h2>Om mig</h2>
+        <p>Hej! Jag arbetar som Innehålls- & Mediaprodu<em>cent på Vektor Studio. Mitt fok</em>us är att hjälpa företag att kommunicera tydligt och skapa ett starkt första intryck på webben. Jag brinner för att kombinera kreativitet med strategi för att skapa innehåll som engagerar besökare och stärker varumärken. </p> 
+        <p>Genom arbete med webbtexter, bildmaterial, k<em>ampanjer och digital kommunikat</em>ion hjälper jag företag att nå ut till rätt målgrupp på ett effektivt sätt. I mina projekt arbetar jag ofta med copywriting, innehållsplanering och visuell kommunikation.</p>
+        <p> Målet är alltid att skapa en enhetlig upplev<em>else där text, bilder och desig</em>n samverkar för att förmedla kundens budskap på bästa möjliga sätt. Nedan kan du se ett urval av projekt där fokus har legat på innehållsproduktion, varumärkesutveckling och digital marknadsföring.</p>
+    </section>
 
     <section class="projects">
         <h2>Projekt jag har arbetat med</h2> 
@@ -50,23 +46,22 @@ Nedan kan du se ett urval av projekt där fokus har legat på innehållsprodukti
 
     <section class="slideshow">
         <h2>Bildspel</h2>
+        
         <div class="images">
             <img id="image-slide" src="images/01-hbildspel.png" alt="Illustration av textproduktion och publicering av innehåll på en weebplats.">
 
         </div>
+
+        <div class="button-container">
         <button id="prev" aria-label="Föregående bild">&#10094;</button><!--varför inte id?-->
         <button id="next" aria-label="Nästa bild">&#10095;</button><!--varför inte id?-->
+        </div>
     </section>
 
+    <a href="#top"><button id="go-top">&#8593;</button></a>
 
-
-    <div><!--class=""??-->
-
-        <a href="index.html">Hem</a>
-    </div>
-
-    <div class="footer">
+    <footer>
         <p>Vektor Studio, Örebro</p>
-    </div>
+    </footer>
 </body>
 </html>
