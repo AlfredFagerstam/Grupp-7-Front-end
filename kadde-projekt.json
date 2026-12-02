@@ -1,0 +1,32 @@
+[
+
+    {
+        "titel": "Företagshemsida",
+        "kund": "Middle Earth Solutions",
+        "beskrivning": "Utveckling av en modenr och responsiv företagshemsida."
+    },
+    
+    {
+        "titel": "Webbutik",
+        "kund": "Inet",
+        "beskrivning": "Utveckling av en användarvänlig webbutik för electronic."
+    },
+    
+    {
+        "titel": "Bokningssystem",
+        "kund": "Stockholm fitness AB",
+        "beskrivning": "Utveckling av ett digitalt system för bokning av träningspass."
+    },
+    
+    {
+        "titel": "Digital restaurangmeny",
+        "kund": "Restaurang Oregano",
+        "beskrivning": "Skapande av en mobilanpassad digital restaurangmeny."
+    },
+    
+    {
+        "titel": "Kundportal",
+        "kund": "Kjell & Company",
+        "beskrivning": "Skapande av en webbportal där kunder kan hantera sin ärenden."
+    }
+]
