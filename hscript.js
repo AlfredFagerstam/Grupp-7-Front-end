@@ -10,8 +10,8 @@
 
 const  writeProjectsToDom = (project) => {
     // skapa flex-item
-    const tag = document.createElement("div")
-    tag.classList.add("flex-item")
+    const projectBox = document.createElement("div")
+    projectBox.classList.add("flex-item")
 
     const title = document.createElement("h3")
     title.textContent = project.title;
@@ -23,12 +23,12 @@ const  writeProjectsToDom = (project) => {
     description.textContent = project.description;
 
     //lägg till allt i container
-    tag.appendChild(title)
-    tag.appendChild(customer)
-    tag.appendChild(description)
+    projectBox.appendChild(title)
+    projectBox.appendChild(customer)
+    projectBox.appendChild(description)
 
     //bifoga? till flexbox
-    document.getElementById("flex-container").appendChild(tag)
+    document.getElementById("flex-container").appendChild(projectBox)
 
 }
 
