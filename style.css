@@ -1,3 +1,6 @@
+/* GLOBALT */
+
+/* Grundelement */
 body {
     font-family: 'Roboto', sans-serif;
     color: #334155;
@@ -39,10 +42,6 @@ img {
     border-radius: 10px;
 }
 
-.scale img:hover {
-    transform: scale(1.05);
-}
-
 a {
     color: #1E293B;
 }
@@ -51,19 +50,9 @@ a:hover {
     background-color: #E2E8F0;
 }
 
-/* Samma regler för flera element*/
-img,
-.card {
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-}
+/* Delade regler */
 
-img,
-#menu a,
-.button,
-.card {
-    transition: all 0.3s ease-in-out;
-}
-
+/* Grid */
 header,
 .banner,
 .about,
@@ -72,6 +61,7 @@ header,
     display: grid;
 }
 
+/* Rutnät */
 .about,
 .card-grid,
 .contact-container {
@@ -79,6 +69,24 @@ header,
     margin: 0 auto;
 }
 
+/* Marginal */
+header img,
+#menuIcon,
+#menu,
+.about-text,
+.about-image {
+    margin: auto 0;
+}
+
+/* Grid-position */
+header img,
+.banner img,
+.banner-text {
+    grid-row: 1;
+    grid-column: 1;
+}
+
+/* Centrerad text */
 .card,
 .banner-text,
 .dark-section,
@@ -86,6 +94,7 @@ header,
     text-align: center;
 }
 
+/* Ljus text */
 #menuIcon,
 #menu a,
 .banner-text h1,
@@ -95,12 +104,37 @@ header,
     color: #F8FAFC;
 }
 
-.field,
-.button {
-    font-family: 'Roboto', sans-serif;
+/* Skuggor */
+img,
+.card {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-/* Header och meny */
+/* Bilder utan rundning och skugga */
+header img,
+.banner img {
+    border-radius: 0;
+    box-shadow: none;
+}
+
+/* Rörelser */
+img,
+#menu a,
+.button,
+.card {
+    transition: all 0.3s ease-in-out;
+}
+
+#menu a:hover,
+.button:hover {
+    transform: scale(1.1);
+}
+
+.scale img:hover {
+    transform: scale(1.05);
+}
+
+/* HEADER */
 header {
     background-color: #1E293B;
     padding: 1em;
@@ -108,19 +142,10 @@ header {
 }
 
 header img {
-    grid-row: 1;
-    grid-column: 1;
     height: 2.5rem;
-    border-radius: 0;
-    box-shadow: none;
 }
 
-header img,
-#menuIcon,
-#menu {
-    margin: auto 0;
-}
-
+/* Meny */
 #menu-toggle {
     display: none;
 }
@@ -147,24 +172,18 @@ header img,
 
 #menu a:hover {
     background-color: #3B82F6;
-    transform: scale(1.1);
 }
 
 #menu-toggle:checked~#menu {
     display: block;
 }
 
-/* Knappar */
+/* KNAPPAR */
 .button {
     display: inline-block;
     margin: 0.5rem;
     padding: 0.6rem 1.6rem;
     border-radius: 25px;
-    font-size: 1rem;
-}
-
-.button:hover {
-    transform: scale(1.1);
 }
 
 .blue-button {
@@ -178,31 +197,22 @@ header img,
 
 .white-button {
     background-color: #F8FAFC;
-    color: #1E293B;
 }
 
-.white-button:hover {
-    background-color: #E2E8F0;
-}
+/* STARTSIDA */
 
-/* Startsida */
+/* Banner */
 .banner {
     background-color: #1E293B;
 }
 
 .banner img {
-    grid-row: 1;
-    grid-column: 1;
     width: 100%;
     max-width: 100%;
     margin: 0;
-    border-radius: 0;
-    box-shadow: none;
 }
 
 .banner-text {
-    grid-row: 1;
-    grid-column: 1;
     max-width: 400px;
     margin: auto;
     padding: 2rem 1rem;
@@ -214,6 +224,7 @@ header img,
     margin: 0;
 }
 
+/* Sektioner */
 .section {
     padding: 1rem;
 }
@@ -230,12 +241,7 @@ header img,
     background-color: #1E293B;
 }
 
-.about-text,
-.about-image {
-    margin: auto 0;
-}
-
-/* Kort (start och konsulter) */
+/* KORT */
 .card {
     width: 90%;
     background-color: #fff;
@@ -269,7 +275,9 @@ header img,
     margin: 0;
 }
 
-/* Kontaktsida */
+/* KONTAKT */
+
+/* Formulär */
 .contact-form {
     max-width: 500px;
     margin: 0 auto;
@@ -281,10 +289,12 @@ label {
     margin: 0.5rem 0;
 }
 
+/* Formulärfält */
 .field {
     width: 90%;
     padding: 0.6rem;
     border-radius: 8px;
+    font-family: 'Roboto', sans-serif;
     font-size: 1rem;
 }
 
@@ -292,6 +302,7 @@ label {
     height: 8rem;
 }
 
+/* Valideringsmeddelanden */
 .validation-text {
     height: 1.4rem;
     margin: 0;
@@ -307,7 +318,9 @@ label {
     color: #2e8b57;
 }
 
-/* Bredare skärmar */
+/* RESPONSIVITET */
+
+/* Från 768px */
 @media only screen and (min-width: 768px) {
 
     #menuIcon {
@@ -358,7 +371,7 @@ label {
     }
 }
 
-/* Mycket breda skärmar: fyra kort på rad */
+/* Från 1100px */
 @media only screen and (min-width: 1100px) {
 
     .card3 {
