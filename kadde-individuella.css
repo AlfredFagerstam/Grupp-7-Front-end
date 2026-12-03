@@ -69,4 +69,17 @@
     margin: 1rem auto;
     background-color: white;
     border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease-in-out; /*transition i .projektkort för en mjuk förstoring och mjuk återgång */
+}
+
+.projektkort:hover{
+    transform: scale(1.05);
+}
+
+
+@media (min-width: 768px) {
+    .projektkort {
+        width: 40%;
+    }
 }
