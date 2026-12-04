@@ -9,6 +9,9 @@ const sendButton = document.getElementById("sendButton")
 const digits = "0123456789"
 const allowedPhoneCharacters = "0123456789+- "
 
+//Minst ett texken före @, minst ett tecken efter och minst två bokstäver efter punkten
+const emailRegex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9-]+\.[a-zA-Z]{2,}$/
+
 /* Skriver en text under ett fält och gör den röd eller grön */
 const showValidation = (elementId, text, isValid) => {
     const validationElement = document.getElementById(elementId)
@@ -21,6 +24,20 @@ const showValidation = (elementId, text, isValid) => {
         validationElement.classList.remove("success")
         validationElement.classList.add("error")
     }
+}
+
+//Returnerar antalet siffror i texten
+const countDigits = (text) => {
+	let count = 0
+	for(let i = 0; i<text.length; i++) {
+		if(digits.includes(text[i])) {
+			count++
+		
+		}
+	
+	}
+	return count
+
 }
 
 /* Returnerar true om texten innehåller minst en siffra */
@@ -79,14 +96,16 @@ const validatePhone = () => {
     }
 
     if (hasOnlyAllowedCharacters(phone, allowedPhoneCharacters) === false) {
-        showValidation("phoneValidation", "Endast siffror, + och - är tillåtna", false)
+        showValidation("phoneValidation", "Endast siffror, mellanslag, + och - är tillåtna", false)
         return false
     }
 
-    if (phone.length < 6) {
-        showValidation("phoneValidation", "Telefonnumret är för kort", false)
-        return false
-    }
+
+	if(countDigits(phone)<8) {
+
+		showValidation("phoneValidation", "Telefonnumret måste innehålla minst 8 siffror", false)
+		return false
+	}
 
     showValidation("phoneValidation", "Telefonnumret ser bra ut", true)
     return true
@@ -95,20 +114,22 @@ const validatePhone = () => {
 const validateEmail = () => {
     const email = emailInput.value
 
-    if (email === "") {
+	if (email === "") {
         showValidation("emailValidation", "E-postadress måste fyllas i", false)
         return false
-    }
+    	}
 
-    if (email.includes("@") === false) {
-        showValidation("emailValidation", "E-postadressen måste innehålla @", false)
-        return false
-    }
+	if (email.length < 3) {
 
-    if (email.includes(".") === false) {
-        showValidation("emailValidation", "E-postadressen måste innehålla en punkt", false)
-        return false
-    }
+		showValidation("emailValidation", "Fortsätt skriva din e-postadress", false)
+		return false
+	}
+
+	if (emailRegex.test(email) === false) {
+
+	showValidation("emailValidation", "Ange en giltig e-postadress", false)
+	return false
+	}
 
     showValidation("emailValidation", "E-postadressen ser bra ut", true)
     return true
