@@ -8,7 +8,7 @@
 }
 
 .presentation{
-    display: grid;
+    display: grid; /*Behövs inte längre då det ursprungligen var tänkt att placera bilder bredvid varandra. */
     max-width: 1000px;
     margin: 0 auto;
 }
