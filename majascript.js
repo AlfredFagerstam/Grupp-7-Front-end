@@ -1,0 +1,1 @@
+const majaContainer = document.getElementById("projekt");

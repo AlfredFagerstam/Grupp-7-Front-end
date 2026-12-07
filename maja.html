@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="majastyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maja</title>
+</head>
+<body>
+    <header>
+        <img src="logo.png" alt="Vektor Studio logotyp">
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" id="menuIcon">&#9776;</label>
+        <ul id="menu">
+            <li><a href="index.html">Hem</a></li>
+            <li><a href="konsulter.html">Konsulter</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </header>
+
+    <main>
+        <div class="banner">
+            <img src="techstudio-banner.png" id="banner" alt="Banner">
+            <div class="bannertext">
+              <h1>Maja Sund</h1>
+              <p>UX/UI-designer på Vektor Studio som fokuserar på tydliga gränssnitt, färgteman och användarupplevelser som är lätta att förstå oavsett skärmstorlek.</p>
+            </div>
+        </div>
+
+        <div class="maintext">
+            <img src="maja.png" id="maja" alt="Bild på Maja">
+            <div class="ommig">
+            <h2>Om mig</h2>
+            <p>Jag heter Maja Sund och jobbar som UX/UI-designer här på Vektor Studio i Örebro. Mitt fokus i varje projekt är att ta krångliga flöden och förvandla dem till gränssnitt som känns helt självklara från första klicket.</p>
+            <p>I mitt dagliga arbete rör jag mig hela vägen från användarresearch och snabba wireframes till klickbara prototyper. Jag lägger extra mycket kärlek på färgteman, typografi och responsiv design, så att upplevelsen flyter lika smidigt på en mobilskärm som på en stor dator.</p>
+            <p>Det roligaste med jobbet är samarbetet i teamet – att bolla lösningar med utvecklarna och se skisserna bli till färdiga webbplatser. När jag inte sitter framför skärmen har jag ofta näsan i ett skissblock med en kaffe bredvid, eller spanar efter ny inspiration inom formgivning och tillgänglighet.</p>
+            </div>
+        </div>
+
+        <div class="bildspel">
+            <img src="" id="bildspelbild" alt="Bildspelsbild">
+            <button type="button" id="bak">Föregående</button>
+            <button type="button" id="fram">Nästa</button>
+        </div>
+
+        <div>
+            <h2>Mina projekt</h2>
+        </div>
+
+        <div class="projekt" id="projekt"></div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="maja.js"></script>
+</body>
+</html>
