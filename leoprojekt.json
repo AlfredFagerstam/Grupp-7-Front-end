@@ -1,0 +1,47 @@
+[
+    {
+        "title": "Ny webbplats för Örebro Cykelverkstad",
+        "customer": "Örebro Cykelverkstad",
+        "description": "Totalrenovering av företagets hemsida med tidsbokning och tydlig prislista.",
+        "details": [
+            "Ökade antalet bokade tider med 40 % på tre månader",
+            "Levererade i tid och inom budget"
+        ]
+    },
+    {
+        "title": "Intranät för Nordic Lager AB",
+        "customer": "Nordic Lager AB",
+        "description": "Samlad startsida för personalinformation och scheman, planerad och levererad på sex veckor.",
+        "details": [
+            "Sparade personalen cirka 5 timmar i veckan på administration",
+            "Samordnade ett team på sex personer under sex veckor"
+        ]
+    },
+    {
+        "title": "Kampanjsida för Kafé Solrosen",
+        "customer": "Kafé Solrosen",
+        "description": "Enkel landningssida för säsongsmenyn, framtagen tillsammans med innehållsteamet.",
+        "details": [
+            "Dubblerade antalet besökare under kampanjperioden",
+            "Tog fram sidan på bara två veckor"
+        ]
+    },
+    {
+        "title": "Bokningstjänst för Fysiocenter Väst",
+        "customer": "Fysiocenter Väst",
+        "description": "Responsiv bokningstjänst där patienter själva väljer tid och behandlare.",
+        "details": [
+            "Minskade antalet uteblivna besök med 25 %",
+            "Införde en tjänst som används av över 300 patienter"
+        ]
+    },
+    {
+        "title": "Portfolio för arkitektbyrån Linje & Form",
+        "customer": "Linje & Form Arkitekter",
+        "description": "Bildtung portfoliosajt med fokus på snabb laddning och tillgänglighet.",
+        "details": [
+            "Halverade laddningstiden för bildtunga sidor",
+            "Ledde till fyra nya kundförfrågningar första månaden"
+        ]
+    }
+]

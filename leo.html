@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leo Nyström - Vektor Studio</title>
+    <link rel="stylesheet" href="leo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/axios@1.7.9/dist/axios.min.js"></script>
+    <script src="leobildspel.js" defer></script>
+    <script src="leoprojekt.js" defer></script>
+    <script src="leokompetenser.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <img src="logo.png" alt="Vektor Studio logotyp">
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" id="menuIcon">&#9776;</label>
+        <ul id="menu">
+            <li><a href="index.html">Hem</a></li>
+            <li><a href="konsulter.html">Konsulter</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
+    </header>
+
+    <section class="section">
+        <div class="profile">
+            <img class="profile-image" src="leo.png" alt="Leo Nyström">
+            <div class="profile-text">
+                <h1>Leo Nyström</h1>
+                <p class="role">Projektledare &amp; Strateg</p>
+                <p>Jag har arbetat med projektledning i över åtta år
+                    och älskar att ta idéer från första skiss till
+                    färdig lansering. Mitt fokus är att hålla ihop
+                    teamet, kunden och tidsplanen.</p>
+                <p>På Vektor Studio ansvarar jag för strategi och
+                    planering i våra webbprojekt. Jag brinner för tydlig
+                    kommunikation och för att lösningarna ska fungera
+                    för både kunden och slutanvändaren.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section gray-section">
+        <h2>Mina projekt</h2>
+        <div class="project-tools">
+            <label for="projectSearch">Sök projekt</label>
+            <input type="text" id="projectSearch">
+            <div>
+                <button id="sortAscendingButton" class="button blue-button">Sortera A–Ö</button>
+                <button id="sortDescendingButton" class="button blue-button">Sortera Ö–A</button>
+            </div>
+        </div>
+        <p>Klicka på ett projekt för att se detaljer. Klicka på det igen för att gå tillbaka.</p>
+        <div id="projectGrid" class="project-grid">
+            <div id="detailsPanel" class="details-panel">
+                <h3 id="detailsTitle">Detaljer</h3>
+                <ul>
+                    <li id="detailsFirst"></li>
+                    <li id="detailsSecond"></li>
+                </ul>
+            </div>
+            <div id="projectList"></div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Bilder och kompetenser</h2>
+        <div class="work-grid">
+            <div class="slideshow">
+                <h3>Bildspel</h3>
+                <img id="slideshowImage" src="leo-slide1.png" alt="Projektmöte på Vektor Studio">
+                <p id="slideshowCounter">Bild 1 av 5</p>
+                <div>
+                    <button id="previousButton" class="button blue-button">Föregående</button>
+                    <button id="nextButton" class="button blue-button">Nästa</button>
+                </div>
+            </div>
+            <div id="skills">
+                <h3>Kompetenser</h3>
+                <p class="skill-name">Projektledning, 95 %</p>
+                <div class="skill-bar">
+                    <div class="skill-fill project-management"></div>
+                </div>
+                <p class="skill-name">Kundkommunikation, 90 %</p>
+                <div class="skill-bar">
+                    <div class="skill-fill customer-communication"></div>
+                </div>
+                <p class="skill-name">Agila metoder, 85 %</p>
+                <div class="skill-bar">
+                    <div class="skill-fill agile-methods"></div>
+                </div>
+                <p class="skill-name">Budget och planering, 80 %</p>
+                <div class="skill-bar">
+                    <div class="skill-fill budget-planning"></div>
+                </div>
+                <p class="skill-name">Webbstrategi, 70 %</p>
+                <div class="skill-bar">
+                    <div class="skill-fill web-strategy"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
