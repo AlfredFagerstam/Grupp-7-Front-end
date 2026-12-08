@@ -41,11 +41,11 @@ axios.get("hannaprojekt.json")
 })
 
 const images = [
-    {src: "images/01-hbildspel.png", alt: "Illustration av textproduktion och publicering av innehåll på en weebplats."},
-    {src: "images/02-hbildspel.png", alt: "Illustration av fotografi och bildhantering för digitalt innehåll."},
-    {src: "images/03-hbildspel.png", alt: "Illustration av digital marknadsföring och kommunikation i sociala medier."},
-    {src: "images/04-hbildspel.png", alt: "Illustration av innehållsplanering och schemaläggning av publicering under en arbetsvecka."},
-    {src: "images/05-hbildspel.png", alt: "Illustration av grafisk profil med färgpalett, typografi och designanalys."}
+    {src: "01-hbildspel.png", alt: "Illustration av textproduktion och publicering av innehåll på en weebplats."},
+    {src: "02-hbildspel.png", alt: "Illustration av fotografi och bildhantering för digitalt innehåll."},
+    {src: "03-hbildspel.png", alt: "Illustration av digital marknadsföring och kommunikation i sociala medier."},
+    {src: "04-hbildspel.png", alt: "Illustration av innehållsplanering och schemaläggning av publicering under en arbetsvecka."},
+    {src: "05-hbildspel.png", alt: "Illustration av grafisk profil med färgpalett, typografi och designanalys."}
 ]
 
 let currentImage = 0
