@@ -1,12 +1,3 @@
-//alert("det funkar")
-
-// fetch("hannaprojekt.json")
-//     .then((response) => { return response.json()})
-//     .then((projects) => {
-//         projects.forEach(project => {
-//             writeProjectsToDom(project)
-//         })
-//     })
 
 const  writeProjectsToDom = (project) => {
     // skapa flex-item
