@@ -18,7 +18,7 @@ const  writeProjectsToDom = (project) => {
     projectBox.appendChild(customer)
     projectBox.appendChild(description)
 
-    //bifoga? till flexbox
+    //bifoga till flexbox
     document.getElementById("flex-container").appendChild(projectBox)
 
 }
