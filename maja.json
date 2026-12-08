@@ -1,0 +1,32 @@
+[
+  {
+    "titel": "Ny webbshop",
+    "kund": "Kaffebönan Örebro",
+    "ar": "2026",
+    "beskrivning": "Tog fram nytt färgtema, tydligare produktkort och ett förenklat kassaflöde anpassat för mobila besökare."
+  },
+  {
+    "titel": "Bokningsapp för gruppträning",
+    "kund": "Kraftverket Gym",
+    "ar": "2026",
+    "beskrivning": "Skapade wireframes och klickbara prototyper för passbokning med fokus på färre klick och en renare kalendervy."
+  },
+  {
+    "titel": "Tillgänglighetslyft på webben",
+    "kund": "Svartån Kulturhus",
+    "ar": "2025",
+    "beskrivning": "Förbättrade färgkontraster, typografi och mobilmeny så besökare lätt hittar evenemang och bokar biljetter oavsett skärmstorlek."
+  },
+  {
+    "titel": "Dashboard för solenergi",
+    "kund": "Nordisk Solenergi AB",
+    "ar": "2025",
+    "beskrivning": "Designade ett responsivt gränssnitt där kunder enkelt kan följa sin elproduktion och förbrukning i realtid utan röriga tabeller."
+  },
+  {
+    "titel": "Nytt designsystem",
+    "kund": "MedFlow Hälsa",
+    "ar": "2024",
+    "beskrivning": "Byggde en gemensam färgpalett och återanvändbara komponenter för knappar och formulär så hela webbtjänsten känns enhetlig."
+  }
+]
