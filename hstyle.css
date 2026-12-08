@@ -1,5 +1,3 @@
-/* :root färger*/ 
-
 h1, h2 {
     text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
 }
@@ -12,7 +10,8 @@ h1, h2 {
 #flex-container {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-around;
+    justify-content: center;
+    gap: 1rem;
 }
 
 /* justify-content: center;
@@ -20,26 +19,13 @@ gap: 1rem; */
 
 .flex-item {
     width: 300px;
-    padding: 1em;
+    padding: 1rem;
     background-color: #1e293b;
-    border-radius: 6%;
+    border-radius: 20px;
     margin: 1rem;
     text-align: center;
     color: #faf6ec;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-}
-
-/* 
-.flex-item p {
-   
-} */
-
-.projects {
-    /* background-color: #547587;  */
-    /* color: #faf6ec; */
-    /* padding: 0.5rem 0.5rem;
-    margin: 2rem auto;
-    border-radius: 20px; */
 }
 
 .projects h2 {
@@ -50,16 +36,6 @@ gap: 1rem; */
     color: #faf6ec;
 }
 
-/* .footer {
-    background-color: #1e293b;
-    margin-top: 2rem;
-    padding: 0.5rem 0;
-}
-
-.footer p {
-    color: #f8fafc;
-} */
-
 .images {
     padding: 0 1rem;
 }
@@ -67,18 +43,6 @@ gap: 1rem; */
 #image-slide {
     width: 100%;
     max-width: 700px;
-}
-
-@media only screen and (min-width: 768px){
-
-    #go-top {
-        display: none;
-    }
-
-    .profile img {
-        max-width: 300px;
-    }
-
 }
 
 .button-container {
@@ -103,15 +67,11 @@ button {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
-em {
-    background-color: aquamarine;
-}
-
 #about-me {
     max-width: 650px;
     padding: 0.5rem 0.5rem;
     margin: 0 auto;
-    background-color: #547587;
+    background-color: #1e293b;
     border-radius: 20px;
     color: #faf6ec;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
@@ -131,93 +91,24 @@ footer p {
     color: #faf6ec;
 }
 
-.skill-bar {
-    background-color: gray;
-    height: 15px;
-    border-radius: 10px;
-    width: 40%;
-    margin: 0 auto;
-}
 
-.skill {
-    height: 100%;
-    border-radius: 10px;
-    background-color: #547587;
-    display: flex;
-    align-items: center;
-    justify-content: right;
-}
+@media only screen and (min-width: 768px){
 
-.skill-text {
-    color: #faf6ec;
-}
-
-@keyframes copywriting-fill {
-    from {
-        width: 0%;
+    #go-top {
+        display: none;
     }
 
-    to {
-        width: 90%;
-    }
-}
-
-.copywriting {
-    animation: copywriting-fill 3s ease forwards;
-}
-
-@keyframes strategy-fill {
-    from {
-        width: 0%;
+    .profile img {
+        max-width: 300px;
     }
 
-    to {
-        width: 85%;
-    }
 }
 
-.strategy {
-    animation: strategy-fill 3s ease forwards;
-}
 
-@keyframes editing-fill {
-    from {
-        width: 0%;
-    }
-    
-    to {
-        width: 75%;
-    }
-}
+@media only screen and (max-width: 650px){
 
-.editing {
-    animation: editing-fill 3s ease forwards;
-}
-
-@keyframes social-fill {
-    from {
-        width: 0%;
+    #about-me {
+        margin: 1rem;
     }
 
-    to {
-        width: 80%;
-    }
-}
-
-.social {
-    animation: social-fill 3s ease forwards;
-}
-
-@keyframes branding-fill {
-    from {
-        width: 0%;
-    }
-
-    to {
-        width: 95%;
-    }
-}
-
-.branding {
-    animation: branding-fill 3s ease forwards;
 }
