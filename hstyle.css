@@ -14,9 +14,6 @@ h1, h2 {
     gap: 1rem;
 }
 
-/* justify-content: center;
-gap: 1rem; */
-
 .flex-item {
     width: 300px;
     padding: 1rem;
