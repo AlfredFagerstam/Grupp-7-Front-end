@@ -1,0 +1,461 @@
+/* GLOBALT */
+
+/* Grundelement */
+body {
+    color: #334155;
+    line-height: 1.6;
+    background-color: #F8FAFC;
+    margin: 0;
+    padding: 0;
+}
+
+h1,
+h2,
+h3 {
+    color: #1E293B;
+}
+
+h1,
+h2 {
+    margin: 2rem 0;
+}
+
+h1 {
+    font-size: clamp(40px, 5vw, 72px);
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: clamp(30px, 3.5vw, 48px);
+}
+
+p {
+    font-size: clamp(18px, 2vw, 26px);
+    margin: 1rem 0;
+    padding: 0 4%;
+}
+
+img {
+    max-width: 95%;
+    height: auto;
+}
+
+
+/* GEMENSAMMA REGLER */
+
+/* Typsnitt */
+body,
+.button,
+.project-tools input {
+    font-family: 'Roboto', sans-serif;
+}
+
+.button,
+.project-tools input,
+.details-panel li {
+    font-size: clamp(16px, 1.6vw, 22px);
+}
+
+.project-tools label,
+.skill-name {
+    font-weight: bold;
+}
+
+/* Färger: blå */
+.blue-button,
+#menu a:hover,
+.skill-fill {
+    background-color: #3B82F6;
+}
+
+.role,
+.customer {
+    color: #3B82F6;
+}
+
+/* Färger: ljusgrå bakgrund */
+.gray-section,
+.skill-bar {
+    background-color: #E2E8F0;
+}
+
+/* Färger: ljus text på mörk header */
+#menuIcon,
+#menu a {
+    color: #F8FAFC;
+}
+
+/* Grid */
+header,
+.profile,
+.work-grid,
+.project-grid {
+    display: grid;
+}
+
+/* Visning */
+img,
+.project-tools label,
+.project-tools input {
+    display: block;
+}
+
+#menu a,
+.button {
+    display: inline-block;
+}
+
+/* Bredd */
+.profile,
+.work-grid,
+.project-grid {
+    max-width: 1000px;
+}
+
+.card,
+.details-panel,
+.slideshow,
+#skills {
+    max-width: 600px;
+}
+
+/* Marginal */
+.profile,
+.work-grid,
+.project-grid,
+.slideshow,
+#skills,
+.details-panel {
+    margin: 0 auto;
+}
+
+img,
+.card {
+    margin: 1rem auto;
+}
+
+header img,
+#menuIcon,
+#menu {
+    margin: auto 0;
+}
+
+/* Centrerad text */
+h1,
+h2,
+h3,
+p,
+.project-tools,
+.slideshow {
+    text-align: center;
+}
+
+/* Skuggor */
+img,
+.card,
+.details-open {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Rundade kanter */
+img {
+    border-radius: 2%;
+}
+
+.button,
+.project-tools input,
+.skill-bar,
+.skill-fill,
+#menu a {
+    border-radius: 25px;
+}
+
+/* Rörelser */
+#menu a,
+.button {
+    transition: all 0.3s ease-in-out;
+}
+
+#menu a:hover,
+.button:hover {
+    transform: scale(1.1);
+}
+
+
+/* HEADER OCH MENY */
+header {
+    background-color: #1E293B;
+    padding: 1em;
+    text-align: right;
+}
+
+header img {
+    grid-row: 1;
+    grid-column: 1;
+    height: 2.5rem;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+#menu-toggle,
+#menu {
+    display: none;
+}
+
+#menuIcon {
+    grid-row: 1;
+    grid-column: 2;
+    font-size: 2rem;
+}
+
+#menu {
+    grid-row: 2;
+    grid-column: 1 / span 2;
+    list-style-type: none;
+    padding: 0;
+}
+
+#menu a {
+    padding: 0.4rem 1rem;
+}
+
+#menu-toggle:checked~#menu {
+    display: block;
+}
+
+
+/* KNAPPAR */
+.button {
+    margin: 0.5rem;
+    padding: 0.6rem 1.6rem;
+    border: none;
+}
+
+.blue-button {
+    color: #fff;
+}
+
+.blue-button:hover {
+    background-color: #334155;
+}
+
+
+/* SEKTIONER */
+.section {
+    padding: 1rem;
+}
+
+
+/* PRESENTATION */
+.profile img {
+    width: 70%;
+    max-width: 300px;
+}
+
+.role,
+.customer {
+    margin: 0;
+}
+
+
+/* PROJEKT */
+.project-tools input {
+    width: 80%;
+    max-width: 350px;
+    margin: 0.5rem auto;
+    padding: 0.5rem 1rem;
+    border: 1px solid #334155;
+}
+
+.card,
+.details-panel {
+    width: 90%;
+    background-color: #fff;
+    border-radius: 15px;
+    transition: all 0.7s ease-in-out;
+}
+
+.card {
+    padding: 1rem 0;
+}
+
+.card h3,
+.work-grid h3,
+.details-panel h3 {
+    font-size: clamp(22px, 2.4vw, 32px);
+    margin: 1rem;
+}
+
+.card p {
+    padding: 0 1rem;
+}
+
+.selected {
+    background-color: #DBEAFE;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+.project-selected .card {
+    display: none;
+}
+
+.project-selected .selected {
+    display: block;
+}
+
+#projectList {
+    grid-row: 1;
+    grid-column: 1;
+}
+
+.details-panel {
+    grid-row: 2;
+    grid-column: 1;
+    height: 0;
+    overflow: hidden;
+    transform: scale(0);
+}
+
+.details-panel ul {
+    padding: 0 1.5rem;
+}
+
+.details-panel li {
+    margin: 0.5rem 0;
+}
+
+.details-open {
+    height: auto;
+    transform: scale(1);
+}
+
+
+/* BILDSPEL OCH KOMPETENSER */
+.slideshow,
+#skills {
+    width: 100%;
+}
+
+.skill-name {
+    margin: 0.75rem 0;
+    text-align: left;
+}
+
+.skill-bar {
+    margin: 0 4%;
+}
+
+.skill-fill {
+    width: 0;
+    height: 1rem;
+    transition: width 1.5s ease-in-out;
+}
+
+.loaded .project-management {
+    width: 95%;
+}
+
+.loaded .customer-communication {
+    width: 90%;
+}
+
+.loaded .agile-methods {
+    width: 85%;
+}
+
+.loaded .budget-planning {
+    width: 80%;
+}
+
+.loaded .web-strategy {
+    width: 70%;
+}
+
+
+/* RESPONSIVITET */
+
+/* Från 768px */
+@media only screen and (min-width: 768px) {
+
+    #menuIcon {
+        display: none;
+    }
+
+    #menu {
+        display: block;
+    }
+
+    #menu li {
+        display: inline-block;
+        margin: 0 0.25rem;
+    }
+
+    .profile {
+        grid-template-columns: 40% 60%;
+    }
+
+    .work-grid,
+    .project-grid {
+        grid-template-columns: 50% 50%;
+    }
+
+    .profile-image,
+    .slideshow {
+        grid-row: 1;
+        grid-column: 1;
+    }
+
+    #menu,
+    .profile-text,
+    #skills,
+    .details-panel {
+        grid-row: 1;
+        grid-column: 2;
+    }
+
+    #projectList {
+        grid-column: 1 / span 2;
+    }
+
+    .profile img {
+        width: 95%;
+        max-width: 95%;
+        margin: 0 auto;
+    }
+
+    .profile-text h1 {
+        margin-top: 0;
+    }
+
+    .card {
+        width: 45%;
+        margin: 1rem 27.5%;
+    }
+
+    .selected {
+        margin: 1rem 2.5%;
+    }
+
+    .details-panel {
+        height: auto;
+        margin: 1rem auto;
+    }
+}
+
+/* Från 1024px */
+@media only screen and (min-width: 1024px) {
+
+    body {
+        line-height: 1.8;
+    }
+
+    .profile,
+    .work-grid,
+    .project-grid {
+        max-width: 1200px;
+    }
+
+    .project-tools input {
+        max-width: 500px;
+    }
+}
