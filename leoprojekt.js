@@ -117,4 +117,12 @@ axios.get('leoprojekt.json')
     .then((response) => {
         allProjects = response.data;
         updateProjectList();
-    });
+    })
+    .catch((error) => {
+    console.log(error);
+
+    const errorMessage = document.createElement('p');
+    errorMessage.textContent = 'Projekten kunde inte läsas in. Försök igen senare.';
+    
+    projectList.appendChild(errorMessage);
+});
