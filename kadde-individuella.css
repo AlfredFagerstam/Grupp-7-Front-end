@@ -1,0 +1,124 @@
+.gridItem1-jonasBild{
+    text-align: center;
+}
+
+.gridItem1-jonasBild img{
+    width: 250px;
+    border-radius: 50%;
+    /* text-align: center; */
+}
+
+/* .gridItem1-jonasBild img:hover{ ersätter hover för att implementera en knapp som ska behandla 
+     transform: scale(1.2);
+} */
+
+.forstorad {
+    transform: scale(1.1);
+}
+
+.presentation{
+    display: grid; /*Behövs inte längre då det ursprungligen var tänkt att placera bilder bredvid varandra. */
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+
+.bildspel img{
+    max-width: 600px;
+    width: 90%;
+    /* border-radius: 10px; finns i gruppens css. */
+}
+
+.bildspel {
+    text-align: center;
+}
+
+
+
+
+/* Projekt sektionen */
+#projektLista {
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 1em;
+}
+
+.projektkort {
+    width: 85%;
+    padding: 1em;
+    margin: 1rem auto;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease-in-out; /*transition i .projektkort för en mjuk förstoring och mjuk återgång */
+}
+
+
+.projektkort:hover{
+    transform: scale(1.05);
+}
+
+
+
+/* Sökfält och dess utseende. Resterande av sökfältets utseende kommer från gemensamma. */
+.projekt{
+    text-align: center;
+}
+
+.projekt .field{
+    max-width: 250px;
+}
+
+
+
+
+/* Kompetens section */
+.kompetenser {
+    max-width: 600px;
+    margin: 0 auto;
+    /* border: 2px solid red; */
+    padding: 1em;
+}
+
+.skillbar{
+    background-color: white;
+    height: 25px; /* Procent fungerar inte här eftersom förälderelementet saknar en bestämd höjd. */
+    border-radius: 10px;
+    /* border: 2px solid red; */
+}
+
+.skill{
+    background-color: #3B82F6;
+    height: 100%;
+    border-radius: 10px;
+    animation: fyllStaplar 2s;
+}
+
+@keyframes fyllStaplar{
+    from{
+        width: 0;
+    }
+}
+
+.html-skill {
+    width: 90%;
+}
+
+.css-skill{
+    width: 80%;
+}
+
+.js-skill{
+    width: 75%;
+}
+
+
+
+/* Layout */
+@media (min-width: 768px) {
+    .projektkort {
+        width: 40%;
+    }
+}
