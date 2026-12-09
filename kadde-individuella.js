@@ -52,10 +52,60 @@ const visaProjekt = (projekt) => {
 
 
 
-axios.get("kadde-projekt.json").then((response) => {
-    const projekt = response.data;
 
-    projekt.forEach(ettProjekt => {
+const sokProjekt = document.getElementById("sokProjekt");
+const sorteraProjekt = document.getElementById("sorteraProjekt");
+
+let allaProjekt = [];
+
+// Filtrerar och sorterar projekten.
+const uppdateraProjekt = () => {
+    const sokText = sokProjekt.value.toLowerCase();
+
+    const filterProjekt = allaProjekt.filter(ettProjekt => {
+        return ettProjekt.titel.toLowerCase().includes(sokText);
+    });
+
+    if (sorteraProjekt.value === "az") {
+        filterProjekt.sort((a, b) => a.titel.localeCompare(b.titel, "sv"));
+    }
+
+    if (sorteraProjekt.value === "za") {
+        filterProjekt.sort((a, b) => b.titel.localeCompare(a.titel, "sv"));
+    }
+
+    document.getElementById("projektLista").innerHTML = "";
+
+    filterProjekt.forEach(ettProjekt => {
         visaProjekt(ettProjekt);
     });
+};
+
+// Hämtar projekten från JSON.
+axios.get("kadde-projekt.json").then((response) => {
+    allaProjekt = response.data;
+    uppdateraProjekt();
 });
+
+// Uppdaterar projekten i realtid.
+sokProjekt.addEventListener("input", () => {
+    uppdateraProjekt();
+});
+
+sorteraProjekt.addEventListener("change", () => {
+    uppdateraProjekt();
+});
+
+
+
+
+//Knapp funktion för att förstora första bilden.
+const bildPaJonas = document.getElementById("bildPaJonas");
+const forstoraKnapp = document.getElementById("forstoraKnapp");
+
+forstoraKnapp.addEventListener("click", () =>{
+    bildPaJonas.classList.toggle("forstorad");
+});
+
+
+

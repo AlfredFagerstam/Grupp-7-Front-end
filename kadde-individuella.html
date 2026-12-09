@@ -6,8 +6,14 @@
     <title>kadde-individuella</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="stylesheet" href="kadde-individuella.css" />
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet"/>
-    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js" defer></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"
+      defer
+    ></script>
     <script src="kadde-individuella.js" defer></script>
   </head>
 
@@ -26,7 +32,10 @@
     <section class="grid-container presentation">
       <h1>Min konsultsida</h1>
       <div class="gridItem1-jonasBild">
-        <img src="jonas.png" alt="bild på Jonas" />
+        <img src="jonas.png" alt="bild på Jonas" id="bildPaJonas" />
+        <button class="button blue-button" id="forstoraKnapp">
+          Förstora / Förminska
+        </button>
       </div>
       <div class="gridItem2-omMig">
         <h2>Om mig</h2>
@@ -50,15 +59,46 @@
     </section>
 
     <section class="bildspel">
-        <h2>Bilder</h2>
-        <img src="jonas.png" id="bild" alt="en bild på jonas">
-        <button class="button blue-button" id="foregaende">Föregående</button>
-        <button class="button blue-button" id="nasta">Nästa</button>
+      <h2>Bilder</h2>
+      <img src="jonas.png" id="bild" alt="en bild på jonas" />
+      <button class="button blue-button" id="foregaende">Föregående</button>
+      <button class="button blue-button" id="nasta">Nästa</button>
+    </section>
+
+    <section class="section gray-section">
+      <div class="kompetenser">
+        <h2>Mina kompetenser</h2>
+
+        <p>HTML</p>
+        <div class="skillbar">
+          <div class="skill html-skill"></div>
+        </div>
+
+        <p>CSS</p>
+        <div class="skillbar">
+          <div class="skill css-skill"></div>
+        </div>
+
+        <p>JavaScript</p>
+        <div class="skillbar">
+          <div class="skill js-skill"></div>
+        </div>
+      </div>
     </section>
 
     <section class="projekt">
-        <h2>Mina projekt</h2>
-        <div id="projektLista"></div>
+      <h2>Mina projekt</h2>
+      <label for="sokProjekt">Sök projekt</label>
+      <input type="text" id="sokProjekt" class="field">
+      <label for="sorteraProjekt">Sortera projekt</label>
+      
+      <select id="sorteraProjekt" class="field">
+        <option value="original">Ursprunglig ordning</option>
+        <option value="az">A-Ö</option>
+        <option value="za">Ö-A</option>
+      </select>
+      
+      <div id="projektLista"></div>
     </section>
   </body>
 </html>

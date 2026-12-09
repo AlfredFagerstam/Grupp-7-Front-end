@@ -28,5 +28,11 @@
         "titel": "Kundportal",
         "kund": "Kjell & Company",
         "beskrivning": "Skapande av en webbportal där kunder kan hantera sin ärenden."
+    },
+
+      {
+        "titel": "Kölappssystem",
+        "kund": "Apoteket",
+        "beskrivning": "Skapande av en digital kölappssystem."
     }
 ]
