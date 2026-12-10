@@ -2,7 +2,7 @@ const foregaendeKnapp = document.getElementById("foregaende");
 const nastaKnapp = document.getElementById("nasta");
 const hamtaBild = document.getElementById("bild");
 
-const bilder = ["jonas.png", "maja.png", "leo.png", "hanna.png"];
+const bilder = ["jonas01.png", "jonas02.png", "jonas03.png", "jonas04.png"];
 
 let valdBild = 0;
 
